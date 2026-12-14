@@ -313,8 +313,7 @@ PathPilotAI/
 
 ---
 
-## 🤝 Contributors & Acknowledgements
+## 🤝 Developer & Acknowledgements
 
-- **Lead Developer:** `<Your Name / GitHub Handle>`
-- **Team / Contributors:** `<Add Contributor Names & Roles>`
+- **Lead Developer:** Krunal Solanki
 - **Acknowledgements:** Built with React, Express, MongoDB Atlas, Groq Cloud, and SerpApi.
