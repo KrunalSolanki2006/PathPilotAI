@@ -1,0 +1,580 @@
+export const IMPORTANT_QUESTIONS_HUB = [
+  {
+    id: 'hr',
+    title: 'HR & Behavioural Interview Questions',
+    description:
+      'Prepare structured STAR-method answers for leadership, teamwork, conflict resolution, and career goals.',
+    accent: 'bg-emerald-50/80 border-emerald-200/80',
+    badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+    resources: [
+      {
+        title: 'GeeksforGeeks HR Interview Questions & Answers',
+        platform: 'GeeksforGeeks',
+        description: 'Commonly asked HR questions with sample answers and framing tips.',
+        url: 'https://www.geeksforgeeks.org/hr-interview-questions/',
+        level: 'All Levels',
+      },
+      {
+        title: 'InterviewBit HR Interview Questions',
+        platform: 'InterviewBit',
+        description: 'Curated HR and behavioural questions for freshers and experienced candidates.',
+        url: 'https://www.interviewbit.com/hr-interview-questions/',
+        level: 'Fresher & Pro',
+      },
+      {
+        title: 'Tech Interview Handbook — Behavioural Guide',
+        platform: 'Tech Interview Handbook',
+        description: 'STAR framework guide and top behavioural questions for software roles.',
+        url: 'https://www.techinterviewhandbook.org/behavioral-interview/',
+        level: 'Structured Guide',
+      },
+    ],
+  },
+  {
+    id: 'technical',
+    title: 'Technical Interview Questions',
+    description:
+      'Core Computer Science, problem-solving, and software engineering concepts tested in technical rounds.',
+    accent: 'bg-blue-50/80 border-blue-200/80',
+    badgeClass: 'bg-blue-100 text-[#1E40AF] border-blue-200',
+    resources: [
+      {
+        title: 'InterviewBit Technical Interview Questions',
+        platform: 'InterviewBit',
+        description: 'Role-focused technical Q&A across DSA, DBMS, OS, and System Design.',
+        url: 'https://www.interviewbit.com/technical-interview-questions/',
+        level: 'Core CS',
+      },
+      {
+        title: 'GeeksforGeeks Last Minute Notes (CS Subjects)',
+        platform: 'GeeksforGeeks',
+        description: 'Concise revision notes for DBMS, OS, CN, and OOP before interviews.',
+        url: 'https://www.geeksforgeeks.org/lmns-gq/',
+        level: 'Quick Revision',
+      },
+      {
+        title: 'Tech Interview Handbook — Software Engineering',
+        platform: 'Tech Interview Handbook',
+        description: 'End-to-end technical interview preparation checklist and study plan.',
+        url: 'https://www.techinterviewhandbook.org/software-engineering-interview-guide/',
+        level: 'Roadmap',
+      },
+    ],
+  },
+  {
+    id: 'company',
+    title: 'Company-Wise Interview Questions',
+    description:
+      'Explore role expectations, interview rounds, and real candidate experiences at top tech companies.',
+    accent: 'bg-indigo-50/80 border-indigo-200/80',
+    badgeClass: 'bg-indigo-100 text-indigo-800 border-indigo-200',
+    resources: [
+      {
+        title: 'GeeksforGeeks Company Interview Corner',
+        platform: 'GeeksforGeeks',
+        description: 'Browse verified interview experiences and round breakdowns by company.',
+        url: 'https://www.geeksforgeeks.org/company-interview-corner/',
+        level: 'Company Prep',
+      },
+      {
+        title: 'InterviewBit Company Preparation Guides',
+        platform: 'InterviewBit',
+        description: 'Company-specific hiring patterns, coding topics, and CS focus areas.',
+        url: 'https://www.interviewbit.com/courses/programming/',
+        level: 'Structured',
+      },
+      {
+        title: 'LeetCode Interview Experiences Discuss',
+        platform: 'LeetCode',
+        description: 'Community-shared interview loops, system design rounds, and coding insights.',
+        url: 'https://leetcode.com/discuss/interview-experience',
+        level: 'Community',
+      },
+    ],
+  },
+  {
+    id: 'faq',
+    title: 'Frequently Asked & System Design',
+    description:
+      'High-impact architectural concepts, scalability fundamentals, and classic CS interview FAQs.',
+    accent: 'bg-amber-50/80 border-amber-200/80',
+    badgeClass: 'bg-amber-100 text-amber-900 border-amber-200',
+    resources: [
+      {
+        title: 'System Design Primer',
+        platform: 'GitHub Open Source',
+        description: 'Comprehensive guide to designing scalable distributed systems for interviews.',
+        url: 'https://github.com/donnemartin/system-design-primer',
+        level: 'Intermediate–Hard',
+      },
+      {
+        title: 'GeeksforGeeks System Design Tutorial',
+        platform: 'GeeksforGeeks',
+        description: 'Caching, load balancing, sharding, and real-world architecture case studies.',
+        url: 'https://www.geeksforgeeks.org/system-design-tutorial/',
+        level: 'Architecture',
+      },
+    ],
+  },
+  {
+    id: 'languages',
+    title: 'Programming Language Questions',
+    description:
+      'Language-specific internals, memory management, async behavior, and syntax nuances.',
+    accent: 'bg-violet-50/80 border-violet-200/80',
+    badgeClass: 'bg-violet-100 text-violet-800 border-violet-200',
+    resources: [
+      {
+        title: 'Python Interview Questions',
+        platform: 'InterviewBit',
+        description: 'Decorators, generators, GIL, memory management, and OOP in Python.',
+        url: 'https://www.interviewbit.com/python-interview-questions/',
+        level: 'Python',
+      },
+      {
+        title: 'JavaScript Interview Questions',
+        platform: 'InterviewBit',
+        description: 'Closures, event loop, promises, prototypes, and ES6+ internals.',
+        url: 'https://www.interviewbit.com/javascript-interview-questions/',
+        level: 'JavaScript',
+      },
+      {
+        title: 'Java Interview Questions',
+        platform: 'InterviewBit',
+        description: 'JVM, collections framework, multithreading, and Spring fundamentals.',
+        url: 'https://www.interviewbit.com/java-interview-questions/',
+        level: 'Java',
+      },
+      {
+        title: 'C++ Interview Questions',
+        platform: 'GeeksforGeeks',
+        description: 'Pointers, STL, virtual functions, smart pointers, and OOP concepts.',
+        url: 'https://www.geeksforgeeks.org/cpp-interview-questions/',
+        level: 'C++',
+      },
+    ],
+  },
+];
+
+export const SUBJECT_MCQ_HUB = [
+  {
+    id: 'dsa',
+    name: 'Data Structures & Algorithms',
+    shortDesc: 'Arrays, trees, graphs, complexity analysis, and algorithmic paradigms.',
+    cardClass: 'bg-indigo-50/80 border-indigo-200/80',
+    accentText: 'text-indigo-700',
+    chapters: [
+      {
+        id: 'dsa-complexity',
+        title: 'Asymptotic Complexity & Recursion',
+        difficulty: 'Easy',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/analysis-of-algorithms-gq/',
+      },
+      {
+        id: 'dsa-linear',
+        title: 'Arrays, Linked Lists, Stacks & Queues',
+        difficulty: 'Easy',
+        platform: 'Sanfoundry',
+        url: 'https://www.sanfoundry.com/data-structure-questions-answers/',
+      },
+      {
+        id: 'dsa-trees-graphs',
+        title: 'Trees, BSTs, Heaps & Graph Traversals',
+        difficulty: 'Medium',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/data-structures-gq/',
+      },
+      {
+        id: 'dsa-dp-greedy',
+        title: 'Sorting, Greedy & Dynamic Programming',
+        difficulty: 'Hard',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/algorithms-gq/',
+      },
+    ],
+  },
+  {
+    id: 'dbms',
+    name: 'Database Management Systems',
+    shortDesc: 'ER modeling, relational algebra, SQL, normalization, and ACID transactions.',
+    cardClass: 'bg-blue-50/80 border-blue-200/80',
+    accentText: 'text-[#2555E8]',
+    chapters: [
+      {
+        id: 'dbms-er',
+        title: 'ER Model & Relational Databases',
+        difficulty: 'Easy',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/dbms-gq/',
+      },
+      {
+        id: 'dbms-sql',
+        title: 'SQL Queries, Joins & Subqueries',
+        difficulty: 'Medium',
+        platform: 'W3Schools',
+        url: 'https://www.w3schools.com/sql/sql_quiz.asp',
+      },
+      {
+        id: 'dbms-norm',
+        title: 'Functional Dependencies & Normalization',
+        difficulty: 'Medium',
+        platform: 'Sanfoundry',
+        url: 'https://www.sanfoundry.com/database-management-system-questions-answers/',
+      },
+      {
+        id: 'dbms-tx',
+        title: 'Transactions, Concurrency & Indexing',
+        difficulty: 'Hard',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/transactions-and-concurrency-control-gq/',
+      },
+    ],
+  },
+  {
+    id: 'os',
+    name: 'Operating Systems',
+    shortDesc: 'Processes, CPU scheduling, deadlocks, virtual memory, and synchronization.',
+    cardClass: 'bg-violet-50/80 border-violet-200/80',
+    accentText: 'text-violet-700',
+    chapters: [
+      {
+        id: 'os-proc',
+        title: 'Processes, Threads & CPU Scheduling',
+        difficulty: 'Easy',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/operating-systems-gq/',
+      },
+      {
+        id: 'os-sync',
+        title: 'Process Synchronization & Deadlocks',
+        difficulty: 'Medium',
+        platform: 'Sanfoundry',
+        url: 'https://www.sanfoundry.com/operating-system-questions-answers/',
+      },
+      {
+        id: 'os-mem',
+        title: 'Memory Management, Paging & Thrashing',
+        difficulty: 'Medium',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/memory-management-gq/',
+      },
+      {
+        id: 'os-disk',
+        title: 'File Systems & Disk Scheduling',
+        difficulty: 'Easy',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/computer-science/operating-systems-concepts/',
+      },
+    ],
+  },
+  {
+    id: 'cn',
+    name: 'Computer Networks',
+    shortDesc: 'OSI/TCP-IP layers, IPv4 subnetting, routing, TCP/UDP, and HTTP/DNS.',
+    cardClass: 'bg-rose-50/80 border-rose-200/80',
+    accentText: 'text-rose-700',
+    chapters: [
+      {
+        id: 'cn-osi',
+        title: 'OSI Model & Data Link Layer',
+        difficulty: 'Easy',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/computer-networks-gq/',
+      },
+      {
+        id: 'cn-ip',
+        title: 'IP Addressing, Subnetting & Routing',
+        difficulty: 'Medium',
+        platform: 'Sanfoundry',
+        url: 'https://www.sanfoundry.com/computer-network-questions-answers/',
+      },
+      {
+        id: 'cn-tcp',
+        title: 'TCP/UDP & Congestion Control',
+        difficulty: 'Medium',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/transport-layer-gq/',
+      },
+      {
+        id: 'cn-app',
+        title: 'DNS, HTTP, SMTP & Network Security',
+        difficulty: 'Easy',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/computer-science/networking/',
+      },
+    ],
+  },
+  {
+    id: 'oop',
+    name: 'Object-Oriented Programming',
+    shortDesc: 'Encapsulation, inheritance, polymorphism, abstraction, and SOLID principles.',
+    cardClass: 'bg-sky-50/80 border-sky-200/80',
+    accentText: 'text-sky-700',
+    chapters: [
+      {
+        id: 'oop-basics',
+        title: 'Classes, Objects & Constructors',
+        difficulty: 'Easy',
+        platform: 'Sanfoundry',
+        url: 'https://www.sanfoundry.com/object-oriented-programming-questions-answers/',
+      },
+      {
+        id: 'oop-pillars',
+        title: 'Inheritance, Polymorphism & Virtual Functions',
+        difficulty: 'Medium',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/c-plus-plus-gq/',
+      },
+      {
+        id: 'oop-java',
+        title: 'Interfaces, Abstract Classes & Exceptions',
+        difficulty: 'Medium',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/java-gq/',
+      },
+    ],
+  },
+  {
+    id: 'se',
+    name: 'Software Engineering',
+    shortDesc: 'SDLC models, Agile/Scrum, testing strategies, and software architecture.',
+    cardClass: 'bg-emerald-50/80 border-emerald-200/80',
+    accentText: 'text-emerald-700',
+    chapters: [
+      {
+        id: 'se-sdlc',
+        title: 'SDLC Models & Agile Methodologies',
+        difficulty: 'Easy',
+        platform: 'Sanfoundry',
+        url: 'https://www.sanfoundry.com/software-engineering-questions-answers/',
+      },
+      {
+        id: 'se-testing',
+        title: 'Software Testing, Verification & QA',
+        difficulty: 'Medium',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/quizzes/software-engineering-gq/',
+      },
+      {
+        id: 'se-design',
+        title: 'Requirements, UML & Design Metrics',
+        difficulty: 'Medium',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/computer-science/software-engineering/',
+      },
+    ],
+  },
+];
+
+export const DSA_PRACTICE_HUB = [
+  {
+    id: 'arrays',
+    topic: 'Arrays',
+    description: 'Two pointers, sliding window, prefix sums, Kadane’s algorithm, and matrix traversal.',
+    difficulties: ['Easy', 'Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'Array Problems', url: 'https://leetcode.com/tag/array/' },
+      { platform: 'GeeksforGeeks', label: 'Array Practice', url: 'https://www.geeksforgeeks.org/array-data-structure/' },
+      { platform: 'HackerRank', label: 'Arrays Track', url: 'https://www.hackerrank.com/domains/data-structures?filters%5Bsubdomains%5D%5B%5D=arrays' },
+    ],
+  },
+  {
+    id: 'strings',
+    topic: 'Strings',
+    description: 'Anagrams, palindromes, pattern matching (KMP/Rabin-Karp), and substring windows.',
+    difficulties: ['Easy', 'Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'String Problems', url: 'https://leetcode.com/tag/string/' },
+      { platform: 'GeeksforGeeks', label: 'String Guide', url: 'https://www.geeksforgeeks.org/string-data-structure/' },
+      { platform: 'HackerRank', label: 'Strings Track', url: 'https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=strings' },
+    ],
+  },
+  {
+    id: 'linked-lists',
+    topic: 'Linked Lists',
+    description: 'Reversal, cycle detection (Floyd’s), merging sorted lists, and LRU cache design.',
+    difficulties: ['Easy', 'Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'Linked List Problems', url: 'https://leetcode.com/tag/linked-list/' },
+      { platform: 'GeeksforGeeks', label: 'Linked List Guide', url: 'https://www.geeksforgeeks.org/data-structures/linked-list/' },
+      { platform: 'HackerRank', label: 'Linked Lists', url: 'https://www.hackerrank.com/domains/data-structures?filters%5Bsubdomains%5D%5B%5D=linked-lists' },
+    ],
+  },
+  {
+    id: 'stacks-queues',
+    topic: 'Stacks and Queues',
+    description: 'Monotonic stacks, next greater element, valid parentheses, and sliding window max.',
+    difficulties: ['Easy', 'Medium'],
+    links: [
+      { platform: 'LeetCode', label: 'Stack Problems', url: 'https://leetcode.com/tag/stack/' },
+      { platform: 'LeetCode', label: 'Queue Problems', url: 'https://leetcode.com/tag/queue/' },
+      { platform: 'GeeksforGeeks', label: 'Stack & Queue', url: 'https://www.geeksforgeeks.org/stack-data-structure/' },
+    ],
+  },
+  {
+    id: 'searching-sorting',
+    topic: 'Searching and Sorting',
+    description: 'Binary search on answers, merge sort, quick sort, and custom comparators.',
+    difficulties: ['Easy', 'Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'Binary Search', url: 'https://leetcode.com/tag/binary-search/' },
+      { platform: 'LeetCode', label: 'Sorting Problems', url: 'https://leetcode.com/tag/sorting/' },
+      { platform: 'GeeksforGeeks', label: 'Sorting Algorithms', url: 'https://www.geeksforgeeks.org/sorting-algorithms/' },
+    ],
+  },
+  {
+    id: 'trees',
+    topic: 'Trees and Binary Trees',
+    description: 'DFS/BFS traversals, LCA, balanced trees, BST validation, and tries.',
+    difficulties: ['Easy', 'Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'Tree Problems', url: 'https://leetcode.com/tag/tree/' },
+      { platform: 'GeeksforGeeks', label: 'Binary Tree Guide', url: 'https://www.geeksforgeeks.org/binary-tree-data-structure/' },
+      { platform: 'HackerRank', label: 'Trees Track', url: 'https://www.hackerrank.com/domains/data-structures?filters%5Bsubdomains%5D%5B%5D=trees' },
+    ],
+  },
+  {
+    id: 'graphs',
+    topic: 'Graphs',
+    description: 'BFS/DFS, topological sort, Dijkstra, Union-Find (DSU), and shortest paths.',
+    difficulties: ['Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'Graph Problems', url: 'https://leetcode.com/tag/graph/' },
+      { platform: 'GeeksforGeeks', label: 'Graph Algorithms', url: 'https://www.geeksforgeeks.org/graph-data-structure-and-algorithms/' },
+      { platform: 'HackerRank', label: 'Graph Theory', url: 'https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=graph-theory' },
+    ],
+  },
+  {
+    id: 'dp',
+    topic: 'Dynamic Programming',
+    description: 'Memoization, tabulation, knapsack, LIS, LCS, and state-transition optimization.',
+    difficulties: ['Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'DP Problems', url: 'https://leetcode.com/tag/dynamic-programming/' },
+      { platform: 'GeeksforGeeks', label: 'DP Patterns', url: 'https://www.geeksforgeeks.org/dynamic-programming/' },
+      { platform: 'HackerRank', label: 'DP Track', url: 'https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=dynamic-programming' },
+    ],
+  },
+  {
+    id: 'recursion-backtracking',
+    topic: 'Recursion and Backtracking',
+    description: 'Subsets, permutations, N-Queens, Sudoku solver, and decision-tree pruning.',
+    difficulties: ['Easy', 'Medium', 'Hard'],
+    links: [
+      { platform: 'LeetCode', label: 'Backtracking', url: 'https://leetcode.com/tag/backtracking/' },
+      { platform: 'GeeksforGeeks', label: 'Backtracking Guide', url: 'https://www.geeksforgeeks.org/backtracking-algorithms/' },
+      { platform: 'HackerRank', label: 'Recursion Track', url: 'https://www.hackerrank.com/domains/algorithms?filters%5Bsubdomains%5D%5B%5D=recursion' },
+    ],
+  },
+];
+
+export const APTITUDE_REASONING_HUB = [
+  {
+    id: 'quant',
+    category: 'Quantitative Aptitude',
+    description: 'Numerical problem-solving speed and accuracy for campus placement tests.',
+    cardClass: 'bg-blue-50/80 border-blue-200/80',
+    badgeClass: 'bg-blue-100 text-[#1E40AF] border-blue-200',
+    topics: [
+      {
+        title: 'Percentages',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/aptitude/percentage/',
+      },
+      {
+        title: 'Profit and Loss',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/aptitude/profit-and-loss/',
+      },
+      {
+        title: 'Time and Work',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/aptitude/time-and-work/',
+      },
+      {
+        title: 'Time, Speed and Distance',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/aptitude/time-and-distance/',
+      },
+      {
+        title: 'Probability',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/aptitude/probability/',
+      },
+      {
+        title: 'Permutations and Combinations',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/aptitude/permutation-and-combination/',
+      },
+    ],
+  },
+  {
+    id: 'logical',
+    category: 'Logical Reasoning',
+    description: 'Pattern recognition, deductive reasoning, and analytical puzzle-solving.',
+    cardClass: 'bg-amber-50/80 border-amber-200/80',
+    badgeClass: 'bg-amber-100 text-amber-900 border-amber-200',
+    topics: [
+      {
+        title: 'Blood Relations',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/logical-reasoning/blood-relation-test/',
+      },
+      {
+        title: 'Direction Sense',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/logical-reasoning/direction-sense-test/',
+      },
+      {
+        title: 'Coding-Decoding',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/coding-decoding-reasoning-questions/',
+      },
+      {
+        title: 'Puzzles',
+        platform: 'GeeksforGeeks',
+        url: 'https://www.geeksforgeeks.org/puzzles/',
+      },
+      {
+        title: 'Seating Arrangements',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/logical-reasoning/seating-arrangement/',
+      },
+      {
+        title: 'Number & Letter Series',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/logical-reasoning/number-series/',
+      },
+    ],
+  },
+  {
+    id: 'verbal',
+    category: 'Verbal Ability',
+    description: 'English comprehension, grammar accuracy, and business communication.',
+    cardClass: 'bg-emerald-50/80 border-emerald-200/80',
+    badgeClass: 'bg-emerald-100 text-emerald-800 border-emerald-200',
+    topics: [
+      {
+        title: 'Grammar & Spotting Errors',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/verbal-ability/spotting-errors/',
+      },
+      {
+        title: 'Vocabulary (Synonyms & Antonyms)',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/verbal-ability/synonyms/',
+      },
+      {
+        title: 'Reading Comprehension',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/verbal-ability/comprehension/',
+      },
+      {
+        title: 'Sentence Correction',
+        platform: 'IndiaBIX',
+        url: 'https://www.indiabix.com/verbal-ability/sentence-correction/',
+      },
+    ],
+  },
+];

@@ -1,0 +1,691 @@
+export const LEARNING_DOMAINS_SEED = [
+  {
+    name: 'Core Computer Science',
+    slug: 'core-computer-science',
+    description: 'Essential CS foundations: algorithms, systems, databases, networks, and architecture.',
+    icon: 'Cpu',
+    order: 1,
+    subjects: [
+      {
+        name: 'DSA',
+        slug: 'dsa',
+        description: 'Data structures, algorithmic paradigms, complexity analysis, and problem solving.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'Arrays, Strings & Asymptotic Analysis',
+            slug: 'arrays-strings-complexity',
+            description: 'Time/space complexity, two-pointer techniques, and sliding window patterns.',
+            topics: [
+              {
+                title: 'Big-O Notation & Complexity Analysis',
+                slug: 'big-o-notation',
+                description: 'Analyze worst-case, average-case, and amortized time and space complexity for algorithms.',
+                difficulty: 'beginner',
+                estimatedMinutes: 25,
+                learningObjectives: [
+                  'Distinguish between Big-O, Omega, and Theta bounds',
+                  'Calculate time complexity of nested loops and recursive functions',
+                  'Evaluate space-time trade-offs in common interview problems',
+                ],
+                importantConcepts: [
+                  'O(1), O(log n), O(n), O(n log n), O(n^2) growth rates',
+                  'Master Theorem for divide-and-conquer recurrences',
+                  'Amortized analysis (e.g., dynamic array resizing)',
+                ],
+                prerequisites: ['Basic programming loops and functions', 'Logarithms'],
+                skills: ['Algorithm Analysis', 'Problem Solving'],
+                resources: [
+                  {
+                    title: 'Big-O Cheat Sheet & Complexity Guide',
+                    provider: 'BigOCheatSheet',
+                    url: 'https://www.bigocheatsheet.com/',
+                    resourceType: 'documentation',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+              {
+                title: 'Sliding Window & Two-Pointer Patterns',
+                slug: 'sliding-window-two-pointers',
+                description: 'Solve contiguous subarray and sorted-array pair problems in O(n) linear time.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 35,
+                learningObjectives: [
+                  'Identify when a brute-force O(n^2) loop can be reduced with two pointers',
+                  'Implement fixed and variable-size sliding windows',
+                ],
+                importantConcepts: [
+                  'Opposite-end pointers vs fast/slow pointers',
+                  'Window invariant maintenance with hash maps',
+                ],
+                prerequisites: ['Arrays & Strings', 'Big-O Notation & Complexity Analysis'],
+                skills: ['Arrays', 'Algorithm Analysis'],
+                resources: [
+                  {
+                    title: 'Two Pointers & Sliding Window Patterns',
+                    provider: 'GeeksforGeeks',
+                    url: 'https://www.geeksforgeeks.org/window-sliding-technique/',
+                    resourceType: 'article',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+          {
+            title: 'Trees, Graphs & Dynamic Programming',
+            slug: 'trees-graphs-dp',
+            description: 'Hierarchical traversals, shortest paths, and memoized state transitions.',
+            topics: [
+              {
+                title: 'BFS & DFS Graph Traversals',
+                slug: 'bfs-dfs-graphs',
+                description: 'Traverse adjacency lists and grids using queues and recursion/stacks.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 40,
+                learningObjectives: [
+                  'Represent directed and undirected graphs with adjacency lists',
+                  'Use BFS for unweighted shortest paths and DFS for cycle detection',
+                ],
+                importantConcepts: [
+                  'Visited set tracking to avoid infinite cycles',
+                  'Connected components and topological sort',
+                ],
+                prerequisites: ['Queues', 'Stacks', 'Recursion'],
+                skills: ['Graphs', 'Problem Solving'],
+                resources: [
+                  {
+                    title: 'Breadth-First & Depth-First Search Visualizations',
+                    provider: 'VisuAlgo',
+                    url: 'https://visualgo.net/en/dfsbfs',
+                    resourceType: 'practice',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: 'DBMS',
+        slug: 'dbms',
+        description: 'Relational modeling, SQL querying, normalization, indexing, and ACID transactions.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'Relational Design & Transactions',
+            slug: 'relational-design-transactions',
+            description: 'ER modeling, normal forms, B+Tree indexes, and concurrency control.',
+            topics: [
+              {
+                title: 'Database Normalization (1NF to BCNF)',
+                slug: 'database-normalization',
+                description: 'Eliminate update, insertion, and deletion anomalies using functional dependencies.',
+                difficulty: 'beginner',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Identify candidate keys and functional dependencies',
+                  'Decompose schemas into 2NF, 3NF, and BCNF without losing data',
+                ],
+                importantConcepts: [
+                  'Partial and transitive dependencies',
+                  'Lossless-join and dependency-preserving decomposition',
+                ],
+                prerequisites: ['Relational tables and primary/foreign keys'],
+                skills: ['SQL', 'Database Design'],
+                resources: [
+                  {
+                    title: 'PostgreSQL Official Documentation: Data Definition',
+                    provider: 'PostgreSQL',
+                    url: 'https://www.postgresql.org/docs/current/ddl.html',
+                    resourceType: 'documentation',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: 'Operating Systems',
+        slug: 'operating-systems',
+        description: 'Processes, threads, CPU scheduling, deadlocks, virtual memory, and file systems.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'Processes, Threads & Concurrency',
+            slug: 'processes-threads-concurrency',
+            description: 'Context switching, synchronization primitives, and deadlock prevention.',
+            topics: [
+              {
+                title: 'Process Synchronization & Mutexes',
+                slug: 'process-synchronization-mutexes',
+                description: 'Prevent race conditions in critical sections using locks and semaphores.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 35,
+                learningObjectives: [
+                  'Explain race conditions and critical section requirements',
+                  'Compare mutexes, counting semaphores, and condition variables',
+                ],
+                importantConcepts: [
+                  'Mutual exclusion, progress, and bounded waiting',
+                  'Deadlock Coffman conditions',
+                ],
+                prerequisites: ['Process vs Thread lifecycle'],
+                skills: ['Operating Systems', 'Concurrency'],
+                resources: [
+                  {
+                    title: 'Operating Systems: Three Easy Pieces (Concurrency)',
+                    provider: 'OSTEP',
+                    url: 'https://pages.cs.wisc.edu/~remzi/OSTEP/',
+                    resourceType: 'course',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'Computer Networks', slug: 'computer-networks', description: 'Protocol stacks, TCP/UDP, DNS, HTTP, congestion control, and routing.', difficulty: 'intermediate', chapters: [] },
+      { name: 'OOP', slug: 'oop', description: 'Encapsulation, inheritance, polymorphism, abstraction, and SOLID design principles.', difficulty: 'beginner', chapters: [] },
+      { name: 'Software Engineering', slug: 'software-engineering', description: 'SDLC, Agile workflows, requirements engineering, architecture, and testing.', difficulty: 'beginner', chapters: [] },
+      { name: 'Theory of Computation', slug: 'theory-of-computation', description: 'Finite automata, regular languages, context-free grammars, and Turing machines.', difficulty: 'advanced', chapters: [] },
+      { name: 'Compiler Design', slug: 'compiler-design', description: 'Lexical analysis, parsing, ASTs, semantic checks, and code optimization.', difficulty: 'advanced', chapters: [] },
+      { name: 'Computer Organization and Architecture', slug: 'coa', description: 'CPU pipelining, cache hierarchy, instruction sets, and memory bus design.', difficulty: 'intermediate', chapters: [] },
+    ],
+  },
+  {
+    name: 'Programming Languages',
+    slug: 'programming-languages',
+    description: 'Master syntax, memory models, idioms, and standard libraries across major languages.',
+    icon: 'Code2',
+    order: 2,
+    subjects: [
+      {
+        name: 'Python',
+        slug: 'python',
+        description: 'Clean Pythonic syntax, data structures, OOP, virtual environments, and typing.',
+        difficulty: 'beginner',
+        chapters: [
+          {
+            title: 'Core Python & Data Structures',
+            slug: 'core-python-data-structures',
+            description: 'Lists, dicts, comprehensions, iterators, and functions.',
+            topics: [
+              {
+                title: 'List Comprehensions, Generators & Iterators',
+                slug: 'python-comprehensions-generators',
+                description: 'Write concise, memory-efficient data transformations in Python.',
+                difficulty: 'beginner',
+                estimatedMinutes: 25,
+                learningObjectives: [
+                  'Replace verbose loops with readable list and dict comprehensions',
+                  'Use generator expressions and yield for lazy evaluation',
+                ],
+                importantConcepts: ['Iterator protocol (__iter__, __next__)', 'Lazy vs eager memory allocation'],
+                prerequisites: ['Python loops and functions'],
+                skills: ['Python'],
+                resources: [
+                  {
+                    title: 'Python Official Tutorial: Data Structures',
+                    provider: 'Python.org',
+                    url: 'https://docs.python.org/3/tutorial/datastructures.html',
+                    resourceType: 'documentation',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: 'JavaScript',
+        slug: 'javascript',
+        description: 'ES6+, closures, event loop, promises, async/await, and DOM fundamentals.',
+        difficulty: 'beginner',
+        chapters: [
+          {
+            title: 'Asynchronous JavaScript & Event Loop',
+            slug: 'async-js-event-loop',
+            description: 'Call stack, microtask queue, Promises, and async/await error handling.',
+            topics: [
+              {
+                title: 'Promises, Async/Await & The Event Loop',
+                slug: 'promises-async-await-event-loop',
+                description: 'Understand non-blocking concurrency in JavaScript runtimes.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Trace execution order across call stack, microtasks, and macrotasks',
+                  'Handle concurrent async operations with Promise.all and try/catch',
+                ],
+                importantConcepts: ['Microtask vs Callback queue', 'Promise chaining and rejection propagation'],
+                prerequisites: ['JavaScript functions and callbacks'],
+                skills: ['JavaScript'],
+                resources: [
+                  {
+                    title: 'MDN: Asynchronous JavaScript',
+                    provider: 'MDN Web Docs',
+                    url: 'https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS',
+                    resourceType: 'documentation',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'C', slug: 'c', description: 'Pointers, manual memory management, structs, and systems programming.', difficulty: 'beginner', chapters: [] },
+      { name: 'C++', slug: 'cpp', description: 'STL containers, smart pointers, templates, and competitive programming.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Java', slug: 'java', description: 'JVM internals, Collections Framework, streams, and enterprise OOP.', difficulty: 'beginner', chapters: [] },
+      { name: 'TypeScript', slug: 'typescript', description: 'Static typing, interfaces, generics, and type-safe application design.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Go', slug: 'go', description: 'Goroutines, channels, interfaces, and high-throughput backend services.', difficulty: 'intermediate', chapters: [] },
+    ],
+  },
+  {
+    name: 'Web Development',
+    slug: 'web-development',
+    description: 'Build responsive frontends, scalable REST APIs, and full-stack web applications.',
+    icon: 'Globe',
+    order: 3,
+    subjects: [
+      {
+        name: 'React',
+        slug: 'react',
+        description: 'Component composition, hooks, state management, routing, and performance.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'React Hooks & State Architecture',
+            slug: 'react-hooks-state',
+            description: 'useState, useEffect, useMemo, custom hooks, and component lifecycle.',
+            topics: [
+              {
+                title: 'Managing Side Effects with useEffect & Custom Hooks',
+                slug: 'react-useeffect-custom-hooks',
+                description: 'Synchronize components with external APIs cleanly without stale closures or leaks.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Use dependency arrays and cleanup functions correctly',
+                  'Extract reusable data-fetching logic into custom hooks',
+                ],
+                importantConcepts: ['Render cycle vs effect timing', 'Cleanup on unmount'],
+                prerequisites: ['JSX', 'React props and useState'],
+                skills: ['React', 'JavaScript'],
+                resources: [
+                  {
+                    title: 'React Official Docs: Synchronizing with Effects',
+                    provider: 'React.dev',
+                    url: 'https://react.dev/learn/synchronizing-with-effects',
+                    resourceType: 'documentation',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: 'REST APIs',
+        slug: 'rest-apis',
+        description: 'HTTP semantics, resource modeling, status codes, validation, and authentication.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'RESTful Design & HTTP Security',
+            slug: 'restful-design-security',
+            description: 'Resource naming, idempotency, rate limiting, and cookie-based JWT auth.',
+            topics: [
+              {
+                title: 'HTTP Status Codes, Validation & Cookie-Based Auth',
+                slug: 'http-status-validation-auth',
+                description: 'Design predictable API contracts and protect routes with HTTP-only cookies.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Select accurate 2xx, 4xx, and 5xx HTTP status codes',
+                  'Implement schema validation and secure HTTP-only cookie sessions',
+                ],
+                importantConcepts: ['Idempotent methods (GET, PUT, DELETE)', 'CORS and SameSite cookie attributes'],
+                prerequisites: ['Basic HTTP requests', 'JSON'],
+                skills: ['REST APIs', 'Node.js', 'Express.js'],
+                resources: [
+                  {
+                    title: 'MDN: HTTP Overview & Status Codes',
+                    provider: 'MDN Web Docs',
+                    url: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Status',
+                    resourceType: 'documentation',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'HTML', slug: 'html', description: 'Semantic markup, forms, accessibility (ARIA), and document structure.', difficulty: 'beginner', chapters: [] },
+      { name: 'CSS', slug: 'css', description: 'Flexbox, Grid, responsive design, custom properties, and Tailwind CSS.', difficulty: 'beginner', chapters: [] },
+      { name: 'JavaScript', slug: 'web-javascript', description: 'DOM manipulation, Fetch API, browser storage, and client-side modules.', difficulty: 'beginner', chapters: [] },
+      { name: 'Node.js', slug: 'nodejs', description: 'Event-driven runtime, streams, modules, and backend process management.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Express', slug: 'express', description: 'Routing, middleware chains, MVC structure, and centralized error handling.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Databases', slug: 'web-databases', description: 'MongoDB, PostgreSQL, schema design, indexing, and query optimization.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Full Stack Development', slug: 'full-stack-development', description: 'End-to-end architecture connecting frontend, APIs, auth, and cloud deployment.', difficulty: 'advanced', chapters: [] },
+    ],
+  },
+  {
+    name: 'AI and Machine Learning',
+    slug: 'ai-and-machine-learning',
+    description: 'From linear algebra and classical ML to deep neural networks and Generative AI.',
+    icon: 'BrainCircuit',
+    order: 4,
+    subjects: [
+      {
+        name: 'Machine Learning Algorithms',
+        slug: 'ml-algorithms',
+        description: 'Supervised and unsupervised learning, model evaluation, and regularization.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'Supervised Learning & Model Evaluation',
+            slug: 'supervised-learning-evaluation',
+            description: 'Regression, classification, cross-validation, and bias-variance trade-off.',
+            topics: [
+              {
+                title: 'Bias-Variance Tradeoff & Cross-Validation',
+                slug: 'bias-variance-cross-validation',
+                description: 'Diagnose underfitting vs overfitting and evaluate models reliably.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Identify high bias vs high variance from training/validation curves',
+                  'Apply k-fold cross-validation and precision/recall metrics',
+                ],
+                importantConcepts: ['L1/L2 Regularization', 'ROC-AUC and F1-score'],
+                prerequisites: ['Linear Algebra basics', 'Python & NumPy'],
+                skills: ['Machine Learning', 'Python'],
+                resources: [
+                  {
+                    title: 'Scikit-learn User Guide: Cross-Validation',
+                    provider: 'scikit-learn',
+                    url: 'https://scikit-learn.org/stable/modules/cross_validation.html',
+                    resourceType: 'documentation',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'Mathematics for ML', slug: 'math-for-ml', description: 'Linear algebra, matrix calculus, eigenvalues, and optimization.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Statistics', slug: 'statistics', description: 'Probability distributions, Bayes theorem, hypothesis testing, and estimators.', difficulty: 'beginner', chapters: [] },
+      { name: 'NumPy', slug: 'numpy', description: 'Vectorized arrays, broadcasting, and numerical computing in Python.', difficulty: 'beginner', chapters: [] },
+      { name: 'Pandas', slug: 'pandas', description: 'DataFrames, cleaning, grouping, merging, and exploratory data analysis.', difficulty: 'beginner', chapters: [] },
+      { name: 'Deep Learning', slug: 'deep-learning', description: 'Backpropagation, CNNs, RNNs, transformers, and PyTorch fundamentals.', difficulty: 'advanced', chapters: [] },
+      { name: 'NLP', slug: 'nlp', description: 'Tokenization, embeddings, attention mechanisms, and text classification.', difficulty: 'advanced', chapters: [] },
+      { name: 'Generative AI', slug: 'generative-ai', description: 'LLMs, prompt engineering, RAG pipelines, and structured tool-calling.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Computer Vision', slug: 'computer-vision', description: 'Image classification, object detection, and convolutional architectures.', difficulty: 'advanced', chapters: [] },
+    ],
+  },
+  {
+    name: 'QA Engineering',
+    slug: 'qa-engineering',
+    description: 'Ensure software reliability with structured test design, automation, and API/load testing.',
+    icon: 'ShieldCheck',
+    order: 5,
+    subjects: [
+      {
+        name: 'API Testing',
+        slug: 'api-testing',
+        description: 'Contract verification, status assertions, auth flows, and automated test suites.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'REST API Test Automation',
+            slug: 'rest-api-test-automation',
+            description: 'Validate response schemas, edge cases, and error payloads.',
+            topics: [
+              {
+                title: 'Designing Positive, Negative & Boundary API Tests',
+                slug: 'positive-negative-api-tests',
+                description: 'Write comprehensive test cases covering auth, validation, and rate limits.',
+                difficulty: 'beginner',
+                estimatedMinutes: 25,
+                learningObjectives: [
+                  'Test 2xx happy paths alongside 400/401/403/404 failure modes',
+                  'Verify response schemas and side effects deterministically',
+                ],
+                importantConcepts: ['Test pyramid', 'Idempotency & fixture isolation'],
+                prerequisites: ['HTTP methods and JSON'],
+                skills: ['API Testing', 'QA Engineering'],
+                resources: [
+                  {
+                    title: 'Postman Learning Center: Writing Tests',
+                    provider: 'Postman',
+                    url: 'https://learning.postman.com/docs/writing-scripts/test-scripts/',
+                    resourceType: 'documentation',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'Software Testing', slug: 'software-testing', description: 'Testing levels, SDLC quality gates, and defect lifecycles.', difficulty: 'beginner', chapters: [] },
+      { name: 'Manual Testing', slug: 'manual-testing', description: 'Exploratory testing, equivalence partitioning, and bug reporting.', difficulty: 'beginner', chapters: [] },
+      { name: 'Test Cases', slug: 'test-cases', description: 'Writing clear preconditions, steps, expected results, and traceability.', difficulty: 'beginner', chapters: [] },
+      { name: 'Automation Testing', slug: 'automation-testing', description: 'Page Object Model, flaky-test prevention, and CI integration.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Selenium', slug: 'selenium', description: 'WebDriver locators, explicit waits, and cross-browser UI automation.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Performance Testing', slug: 'performance-testing', description: 'Load, stress, latency percentiles (p95/p99), and bottleneck profiling.', difficulty: 'advanced', chapters: [] },
+    ],
+  },
+  {
+    name: 'Cloud and DevOps',
+    slug: 'cloud-and-devops',
+    description: 'Linux systems, containers, CI/CD pipelines, and cloud infrastructure.',
+    icon: 'Cloud',
+    order: 6,
+    subjects: [
+      {
+        name: 'Docker',
+        slug: 'docker',
+        description: 'Containerization, Dockerfiles, multi-stage builds, and Docker Compose.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'Container Fundamentals & Dockerfiles',
+            slug: 'container-fundamentals-dockerfiles',
+            description: 'Images, layers, volumes, and network isolation.',
+            topics: [
+              {
+                title: 'Writing Optimized Multi-Stage Dockerfiles',
+                slug: 'multi-stage-dockerfiles',
+                description: 'Package Node.js and Python apps into minimal, reproducible container images.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Understand image layer caching and .dockerignore',
+                  'Separate build dependencies from runtime images using multi-stage builds',
+                ],
+                importantConcepts: ['Container vs VM', 'Layer caching & non-root users'],
+                prerequisites: ['Basic Linux CLI commands'],
+                skills: ['Docker', 'Linux'],
+                resources: [
+                  {
+                    title: 'Docker Official Docs: Multi-stage Builds',
+                    provider: 'Docker',
+                    url: 'https://docs.docker.com/build/building/multi-stage/',
+                    resourceType: 'documentation',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'Linux', slug: 'linux', description: 'Shell scripting, permissions, systemd services, and process monitoring.', difficulty: 'beginner', chapters: [] },
+      { name: 'AWS', slug: 'aws', description: 'IAM, EC2, S3, RDS, VPC basics, and serverless deployments.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Azure', slug: 'azure', description: 'Azure App Service, storage, identities, and cloud-native hosting.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Google Cloud', slug: 'google-cloud', description: 'Cloud Run, Compute Engine, IAM, and managed databases.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Kubernetes', slug: 'kubernetes', description: 'Pods, Deployments, Services, ConfigMaps, and cluster scaling.', difficulty: 'advanced', chapters: [] },
+      { name: 'CI/CD', slug: 'cicd', description: 'Automated testing, linting, and zero-downtime deployment pipelines.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Git and GitHub', slug: 'git-and-github', description: 'Branching strategies, rebasing, pull requests, and conflict resolution.', difficulty: 'beginner', chapters: [] },
+      { name: 'Deployment', slug: 'deployment', description: 'Environment variables, reverse proxies, TLS, and production health checks.', difficulty: 'intermediate', chapters: [] },
+    ],
+  },
+  {
+    name: 'Networking and Cybersecurity',
+    slug: 'networking-and-cybersecurity',
+    description: 'Understand network protocols, secure systems, and application threat defense.',
+    icon: 'Network',
+    order: 7,
+    subjects: [
+      {
+        name: 'Security Fundamentals',
+        slug: 'security-fundamentals',
+        description: 'CIA triad, authentication security, OWASP Top 10, and cryptography basics.',
+        difficulty: 'beginner',
+        chapters: [
+          {
+            title: 'Web & Application Security Basics',
+            slug: 'web-application-security',
+            description: 'Preventing injection, XSS, CSRF, and broken access control.',
+            topics: [
+              {
+                title: 'OWASP Top 10 & Secure Authentication',
+                slug: 'owasp-top-10-auth',
+                description: 'Identify common web vulnerabilities and apply defense-in-depth mitigations.',
+                difficulty: 'intermediate',
+                estimatedMinutes: 35,
+                learningObjectives: [
+                  'Recognize SQL/NoSQL injection, XSS, and CSRF attack vectors',
+                  'Apply parameterized queries, output encoding, and HTTP-only cookies',
+                ],
+                importantConcepts: ['Principle of least privilege', 'Salted password hashing (bcrypt/Argon2)'],
+                prerequisites: ['HTTP basics', 'Web requests'],
+                skills: ['Cybersecurity', 'REST APIs'],
+                resources: [
+                  {
+                    title: 'OWASP Top Ten Web Application Security Risks',
+                    provider: 'OWASP',
+                    url: 'https://owasp.org/www-project-top-ten/',
+                    resourceType: 'documentation',
+                    difficulty: 'intermediate',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'TCP/IP', slug: 'tcp-ip', description: 'Three-way handshake, flow control, IP addressing, and subnetting.', difficulty: 'intermediate', chapters: [] },
+      { name: 'OSI Model', slug: 'osi-model', description: 'Seven-layer networking abstraction from physical links to application protocols.', difficulty: 'beginner', chapters: [] },
+      { name: 'Routing', slug: 'routing', description: 'Static vs dynamic routing, BGP/OSPF concepts, and packet forwarding.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Switching', slug: 'switching', description: 'MAC tables, VLANs, spanning tree, and Layer 2 switching.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Network Security', slug: 'network-security', description: 'Firewalls, TLS/SSL, VPNs, and intrusion detection principles.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Linux Networking', slug: 'linux-networking', description: 'ip, ss, tcpdump, iptables/nftables, and DNS diagnostics.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Threat Awareness', slug: 'threat-awareness', description: 'Phishing, supply-chain risks, credential hygiene, and incident response.', difficulty: 'beginner', chapters: [] },
+    ],
+  },
+  {
+    name: 'App Development and Aptitude',
+    slug: 'app-development-and-aptitude',
+    description: 'Mobile engineering frameworks paired with placement aptitude and reasoning.',
+    icon: 'Smartphone',
+    order: 8,
+    subjects: [
+      {
+        name: 'React Native',
+        slug: 'react-native',
+        description: 'Cross-platform iOS/Android apps using React, native bridges, and navigation.',
+        difficulty: 'intermediate',
+        chapters: [
+          {
+            title: 'Cross-Platform UI & Navigation',
+            slug: 'cross-platform-ui-navigation',
+            description: 'Flexbox layout in React Native, stack/tab navigation, and async storage.',
+            topics: [
+              {
+                title: 'React Native Core Components & Responsive Layouts',
+                slug: 'rn-core-components-layouts',
+                description: 'Build adaptive mobile screens using View, FlatList, and Flexbox.',
+                difficulty: 'beginner',
+                estimatedMinutes: 30,
+                learningObjectives: [
+                  'Structure performant scrollable lists with FlatList',
+                  'Handle safe areas and platform-specific styling',
+                ],
+                importantConcepts: ['Virtualized lists vs ScrollView', 'Platform-specific extensions'],
+                prerequisites: ['React fundamentals'],
+                skills: ['React Native', 'JavaScript'],
+                resources: [
+                  {
+                    title: 'React Native Official Docs: Core Components',
+                    provider: 'React Native',
+                    url: 'https://reactnative.dev/docs/components-and-apis',
+                    resourceType: 'documentation',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      {
+        name: 'Quantitative Aptitude',
+        slug: 'quantitative-aptitude',
+        description: 'Percentages, ratios, probability, permutations, and time-speed-distance for placements.',
+        difficulty: 'beginner',
+        chapters: [
+          {
+            title: 'Probability, Permutations & Ratios',
+            slug: 'probability-permutations-ratios',
+            description: 'High-frequency placement test topics solved with structured shortcuts.',
+            topics: [
+              {
+                title: 'Combinatorics & Conditional Probability Basics',
+                slug: 'combinatorics-conditional-probability',
+                description: 'Solve counting, arrangement, and probability questions accurately under time limits.',
+                difficulty: 'beginner',
+                estimatedMinutes: 25,
+                learningObjectives: [
+                  'Distinguish when order matters (permutations vs combinations)',
+                  'Compute conditional probabilities cleanly',
+                ],
+                importantConcepts: ['nPr vs nCr formulas', 'Independent vs mutually exclusive events'],
+                prerequisites: ['Basic arithmetic and fractions'],
+                skills: ['Quantitative Aptitude'],
+                resources: [
+                  {
+                    title: 'Khan Academy: Probability & Combinatorics',
+                    provider: 'Khan Academy',
+                    url: 'https://www.khanacademy.org/math/statistics-probability/probability-library',
+                    resourceType: 'course',
+                    difficulty: 'beginner',
+                  },
+                ],
+              },
+            ],
+          },
+        ],
+      },
+      { name: 'Android', slug: 'android', description: 'Kotlin, Jetpack Compose, Activity lifecycle, and local persistence.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Flutter', slug: 'flutter', description: 'Dart language, widget trees, state management, and cross-platform rendering.', difficulty: 'intermediate', chapters: [] },
+      { name: 'Mobile Architecture', slug: 'mobile-architecture', description: 'MVVM, offline caching, push notifications, and app performance.', difficulty: 'advanced', chapters: [] },
+      { name: 'Logical Reasoning', slug: 'logical-reasoning', description: 'Syllogisms, seating arrangements, blood relations, and deductive puzzles.', difficulty: 'beginner', chapters: [] },
+      { name: 'Verbal Ability', slug: 'verbal-ability', description: 'Reading comprehension, grammar precision, and para-jumbles.', difficulty: 'beginner', chapters: [] },
+      { name: 'Analytical Reasoning', slug: 'analytical-reasoning', description: 'Data interpretation, pattern recognition, and multi-constraint puzzles.', difficulty: 'intermediate', chapters: [] },
+    ],
+  },
+];
