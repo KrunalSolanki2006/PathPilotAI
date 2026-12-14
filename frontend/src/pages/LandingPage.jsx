@@ -19,6 +19,10 @@ import {
   Calculator,
   Mic,
   Volume2,
+  Video,
+  Clock,
+  Bot,
+  User,
   Briefcase,
   TrendingUp,
   CheckCircle2,
@@ -461,51 +465,111 @@ export function LandingPage() {
               </Reveal>
 
               <Reveal delay={0.1} className="lg:col-span-6">
-                <Card className="p-6 sm:p-8 bg-[#F6F8FF] border-[#CBD5E1]">
-                  <div className="flex items-center justify-between mb-6">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-[#2555E8] text-white flex items-center justify-center">
-                        <Volume2 className="w-5 h-5" />
-                      </div>
+                <Card className="p-4 sm:p-5 bg-[#172554] text-white border-[#1E3A8A] shadow-[0_24px_55px_-18px_rgba(23,37,84,0.45)] overflow-hidden">
+                  {/* Interview Room Top Header */}
+                  <div className="flex flex-wrap items-center justify-between gap-2 pb-3.5 mb-4 border-b border-white/10">
+                    <div className="flex items-center gap-2.5">
+                      <span className="w-8 h-8 rounded-xl bg-[#2555E8] text-white flex items-center justify-center shrink-0">
+                        <Mic className="w-4 h-4" />
+                      </span>
                       <div>
-                        <p className="text-sm font-bold text-[#172554]">
-                          Voice Mock Interview Preview
+                        <p className="text-xs sm:text-sm font-bold text-white leading-tight">
+                          AI Voice Mock Interview Room
                         </p>
-                        <p className="text-xs text-[#64748B]">Backend Engineering Track</p>
+                        <p className="text-[11px] text-blue-200/80">
+                          Backend Developer &bull; Medium &bull; Question 2 of 5
+                        </p>
                       </div>
                     </div>
-                    <Badge variant="yellow">Interactive Session</Badge>
+
+                    <div className="flex items-center gap-1.5">
+                      <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-[11px] font-semibold text-emerald-300">
+                        <Video className="w-3 h-3" />
+                        Cam On
+                      </span>
+                      <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/10 text-[11px] font-bold text-[#FFD84D] tabular-nums">
+                        <Clock className="w-3 h-3" />
+                        14:22
+                      </span>
+                    </div>
                   </div>
 
-                  <div className="space-y-4">
-                    <div className="bg-white rounded-2xl p-4 border border-[#E2E8F0]">
-                      <p className="text-xs font-bold text-[#2555E8] mb-1">AI Interviewer</p>
-                      <p className="text-sm text-[#172033]">
-                        &ldquo;How would you design rate limiting for a public REST API, and what
-                        trade-offs exist between token bucket and sliding window?&rdquo;
-                      </p>
+                  {/* Two-Pane Interviewer & Candidate Stage */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-3.5">
+                    {/* Left: AI Interviewer */}
+                    <div className="rounded-2xl bg-[#0F1B3D] border border-white/10 p-3.5 flex flex-col justify-between gap-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <div className="flex items-center gap-2.5">
+                          <div className="w-9 h-9 rounded-full bg-[#2555E8]/25 border border-[#2555E8] text-[#FFD84D] flex items-center justify-center shrink-0">
+                            <Bot className="w-4 h-4" />
+                          </div>
+                          <div>
+                            <p className="text-xs font-bold text-white">Sarah Williams</p>
+                            <p className="text-[10px] text-blue-200/75">Senior Technical Interviewer</p>
+                          </div>
+                        </div>
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#2555E8]/25 text-[10px] font-semibold text-blue-200">
+                          <Volume2 className="w-3 h-3 text-[#FFD84D]" />
+                          Speaking
+                        </span>
+                      </div>
+
+                      <div className="rounded-xl bg-white/6 border border-white/10 p-3">
+                        <p className="text-[11px] text-blue-100 leading-relaxed">
+                          &ldquo;How would you design rate limiting for a public REST API, and what
+                          trade-offs exist between token bucket and sliding window?&rdquo;
+                        </p>
+                      </div>
                     </div>
 
-                    <div className="bg-[#172554] text-white rounded-2xl p-4">
-                      <div className="flex items-center justify-between mb-2">
-                        <span className="text-xs font-semibold text-[#FFD84D]">
-                          Your Voice Response
+                    {/* Right: Candidate Camera & Live Mic */}
+                    <div className="rounded-2xl bg-[#0F1B3D] border border-white/10 p-3.5 flex flex-col justify-between gap-3">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="text-xs font-bold text-white">Candidate (You)</span>
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-[#FFD84D]/15 text-[10px] font-semibold text-[#FFD84D]">
+                          <Mic className="w-3 h-3" />
+                          Listening
                         </span>
-                        <span className="text-[11px] text-blue-200">Structured Transcript</span>
                       </div>
-                      <div className="flex items-center gap-1.5 h-6 mb-2" aria-hidden="true">
-                        {[14, 24, 18, 28, 16, 22, 26, 14, 20, 24, 15, 19].map((h, i) => (
-                          <span
-                            key={i}
-                            style={{ height: `${h}px` }}
-                            className="w-1.5 rounded-full bg-[#FFD84D]/90"
-                          />
-                        ))}
+
+                      {/* Stylized Camera Preview */}
+                      <div className="rounded-xl bg-gradient-to-b from-[#1E3A8A]/40 to-[#0B132B] border border-white/10 h-20 flex flex-col items-center justify-center gap-1.5">
+                        <div className="w-9 h-9 rounded-full bg-white/15 border border-white/25 flex items-center justify-center text-white">
+                          <User className="w-4 h-4" />
+                        </div>
+                        <div className="flex items-center gap-1 h-4" aria-hidden="true">
+                          {[8, 14, 10, 16, 11, 15, 9, 13, 8].map((h, i) => (
+                            <span
+                              key={i}
+                              style={{ height: `${h}px` }}
+                              className="w-1 rounded-full bg-[#FFD84D]"
+                            />
+                          ))}
+                        </div>
                       </div>
-                      <p className="text-xs text-blue-100/90 leading-relaxed">
-                        &ldquo;I would use Redis atomic counters with a sliding window log or token
+
+                      <p className="text-[11px] text-blue-100/85 leading-relaxed line-clamp-2">
+                        &ldquo;I would use Redis atomic counters with a sliding window or token
                         bucket depending on burst tolerance...&rdquo;
                       </p>
+                    </div>
+                  </div>
+
+                  {/* Live 5-Point Rubric Strip */}
+                  <div className="rounded-xl bg-white/8 border border-white/10 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+                    <span className="font-semibold text-blue-100">
+                      Live 5-Point Rubric Evaluation
+                    </span>
+                    <div className="flex items-center gap-2">
+                      <span className="px-2 py-0.5 rounded-md bg-white/10 text-blue-100">
+                        Technical: 8.5/10
+                      </span>
+                      <span className="px-2 py-0.5 rounded-md bg-white/10 text-blue-100">
+                        Clarity: 8/10
+                      </span>
+                      <span className="px-2 py-0.5 rounded-md bg-[#FFD84D] text-[#172554] font-bold">
+                        Score: 84/100
+                      </span>
                     </div>
                   </div>
                 </Card>
